@@ -10,6 +10,7 @@ Quick start<br/>
 [Instance types](https://github.com/Biplon/Instances/wiki/Instance-types)<br/>
 [Task types](https://github.com/Biplon/Instances/wiki/Task-types)<br/>
 Repetitive types <br/>
+Event types <br/>
 Manage multi instances<br/>
 
 # Files
