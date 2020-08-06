@@ -19,7 +19,7 @@ repetitive:
     type: SendMassage
     timer: 60.0
     text: 'lululululu'
-### ExecuteCommand:<br/>
+### ExecuteCommand(all player in instance group):<br/>
     type: ExecuteCommand
     timer: 60.0
     command: 'give %player% dirt 1'
