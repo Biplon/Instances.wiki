@@ -15,7 +15,7 @@ repetitive:
     monster: zombie
     amount: 1
     spawnpointid: 0
-### SendMassage:<br/>
+### SendMassage(all player in instance group):<br/>
     type: SendMassage
     timer: 60.0
     text: 'lululululu'
