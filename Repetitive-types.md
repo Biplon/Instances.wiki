@@ -18,6 +18,7 @@ repetitive:
 ### SendMassage(all player in instance group):<br/>
     type: SendMassage
     timer: 60.0
+    actionbar: true
     text: 'lululululu'
 ### ExecuteCommand(all player in instance group):<br/>
     type: ExecuteCommand
