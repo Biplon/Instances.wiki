@@ -11,6 +11,7 @@ Quick start<br/>
 [Task types](https://github.com/Biplon/Instances/wiki/Task-types)<br/>
 Repetitive types <br/>
 Event types <br/>
+Trigger types <br/>
 Manage multi instances<br/>
 
 # Files
