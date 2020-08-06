@@ -1,7 +1,7 @@
 **Task type for instance type:  <br/>**
 
 **Wave: <br/>**
-CreatureWave: Spawn Creature on specific spawnpoint <br/>
+CreatureWave: Spawn Creature on specific spawnpoints <br/>
 Event: Not implemented<br/>
 <br/>
 
