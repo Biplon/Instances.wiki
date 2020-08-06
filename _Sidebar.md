@@ -7,7 +7,7 @@ Commands and permmisions<br/>
 #Create instance<br/>
 Quick start<br/>
 Instance types<br/>
-Task typs<br/>
+Task types<br/>
 Magae multi instances<br/>
 
 #Files</br>
