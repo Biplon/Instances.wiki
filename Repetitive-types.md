@@ -23,4 +23,5 @@ repetitive:
 ### ExecuteCommand(all player in instance group):<br/>
     type: ExecuteCommand
     timer: 60.0
+    playercommand: true
     command: 'give %player% dirt 1'
