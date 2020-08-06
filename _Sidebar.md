@@ -1,17 +1,18 @@
 Manual
 <br/>
-#Install and config<br/>
+# Install and config
+<br/>
 Install<br/>
 Commands and permissions<br/>
 
-#Create instance<br/>
+# Create instance
 <br/>
 Quick start<br/>
 Instance types<br/>
 Task types<br/>
 Manage multi instances<br/>
 
-#Files</br>
+# Files
 <br/>
 Default config file<br/>
 Example instance config file<br/>
