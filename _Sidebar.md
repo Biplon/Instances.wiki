@@ -1,7 +1,7 @@
 Manual
 <br/>
 # Install and config
-Install<br/>
+[Install](https://github.com/Biplon/Instances/wiki/Install)<br/>
 Commands and permissions<br/>
 
 # Create instance
