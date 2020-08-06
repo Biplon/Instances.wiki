@@ -6,7 +6,7 @@ Commands and permissions<br/>
 
 # Create instance
 Quick start<br/>
-Instance types<br/>
+[Instance types](https://github.com/Biplon/Instances/wiki/Instance-types)<br/>
 Task types<br/>
 Manage multi instances<br/>
 
