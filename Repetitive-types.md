@@ -1,5 +1,14 @@
 Can add to all instance types.<br/>
 Timer in sec.<br/>
+
+### Implementation:
+<pre>
+repetitive:
+  '0':
+    type:
+  '1':
+    type: 
+</pre>
 ### SpawnCreature:<br/>
     type: SpawnCreature
     timer: 10.0
