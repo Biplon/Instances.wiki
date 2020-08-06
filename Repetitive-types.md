@@ -1,0 +1,15 @@
+timer in sec.
+### SpawnCreature:<br/>
+    type: SpawnCreature
+    timer: 10.0
+    monster: zombie
+    amount: 1
+    spawnpointid: 0
+### SendMassage:<br/>
+    type: SendMassage
+    timer: 60.0
+    text: 'lululululu'
+### ExecuteCommand:<br/>
+    type: ExecuteCommand
+    timer: 60.0
+    command: 'give %player% dirt 1'
