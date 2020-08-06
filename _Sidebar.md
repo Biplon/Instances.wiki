@@ -1,16 +1,16 @@
 Manual
+<br/>
+#Install and config<br/>
+Install<br/>
+Commands and permmisions<br/>
 
-#Install and config
-Install
-Commands and permmisions
+#Create instance<br/>
+Quick start<br/>
+Instance types<br/>
+Task typs<br/>
+Magae multi instances<br/>
 
-#Create instance
-Quick start
-Instance types
-Task typs
-Magae multi instances
-
-#Files
-Default config file
-Example instance config file
-Example instance file
+#Files</br>
+Default config file<br/>
+Example instance config file<br/>
+Example instance file<br/>
