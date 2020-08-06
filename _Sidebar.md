@@ -2,7 +2,7 @@ Manual
 <br/>
 #Install and config<br/>
 Install<br/>
-Commands and permmisions<br/>
+Commands and permissions<br/>
 
 #Create instance<br/>
 Quick start<br/>
