@@ -1,4 +1,5 @@
-timer in sec.
+Can add to all instance types.<br/>
+Timer in sec.<br/>
 ### SpawnCreature:<br/>
     type: SpawnCreature
     timer: 10.0
