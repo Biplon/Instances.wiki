@@ -8,7 +8,7 @@ Commands and permmisions<br/>
 Quick start<br/>
 Instance types<br/>
 Task types<br/>
-Magae multi instances<br/>
+Manage multi instances<br/>
 
 #Files</br>
 Default config file<br/>
