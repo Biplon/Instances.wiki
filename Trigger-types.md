@@ -10,6 +10,7 @@ trigger:
     type: 
 </pre>
 ### OnCreatureDeath:<br/>
+<pre>
     type: OnCreatureDeath
     singleuse: false
     #if costum name else  ''
@@ -18,23 +19,31 @@ trigger:
     regionid: main
     effect: 
 	presetid: 0 
+</pre>
 ### OnPlayerDeath:<br/>
+<pre>
     type: OnPlayerDeath
     singleuse: false
     regionid: main
     effect: 
 	presetid: 0
+</pre>
 ### OnRegionEnter:<br/>
+<pre>
     type: OnRegionEnter
     singleuse: false
     regionid: 0
     effect: 
 	presetid: 0
+</pre>
 ### OnRegionLeave:<br/>
+<pre>
     type: OnRegionLeave
     singleuse: false
     regionid: 0
+</pre>
 ### OnBlockClick:<br/>
+<pre>
     type: OnBlockClick
     singleuse: false
     posid: 0
@@ -42,7 +51,9 @@ trigger:
     material: Stone
     effect: 
 	presetid: 0
+</pre>
 ### OnClickWithItem:<br/>
+<pre>
     type: OnClickWithItem
     singleuse: false
     posid: 1
@@ -54,29 +65,38 @@ trigger:
     material: Stone
     effect: 
 	presetid: 0
+</pre>
 ### OnLeverChange:<br/>
+<pre>
     type: OnLeverChange
     singleuse: false
     powered: true
     posid: 2
     effect: 
 	presetid: 0
+</pre>
 ### OnPressurePlateActivate:<br/>
+<pre>
     type: OnPressurePlateActivate
     singleuse: false
     posid: 3
     effect: 
 	presetid: 0
+</pre>
 ### OnButtonClick:<br/>
+<pre>
     type: OnButtonClick
     singleuse: false
     posid: 4
     effect: 
 	presetid: 0
+</pre>
 ### OnChat:<br/>
+<pre>
     type: OnChat
     singleuse: false
     regionid: main
     text: 'schnitzel'
     effect: 
 	presetid: 0
+</pre>
