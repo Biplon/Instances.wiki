@@ -17,5 +17,5 @@ Manage multi instances<br/>
 # Files
 Default config file<br/>
 Default lang file<br/>
-[Example instance config file(Wave)](https://github.com/Biplon/Instances/wiki/Example-instance-config-file(Wave))<br/>
-[Example instance file](https://github.com/Biplon/Instances/wiki/Example-instance-file)<br/>
+[Exa instance config file (Wave)](https://github.com/Biplon/Instances/wiki/Example-instance-config-file(Wave))<br/>
+[Exa instance file](https://github.com/Biplon/Instances/wiki/Example-instance-file)<br/>
