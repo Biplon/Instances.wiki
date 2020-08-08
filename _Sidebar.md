@@ -18,4 +18,4 @@ Manage multi instances<br/>
 Default config file<br/>
 Default lang file<br/>
 Example instance config file<br/>
-Example instance file<br/>
+[Example instance file](https://github.com/Biplon/Instances/wiki/Example-instance-file)<br/>
