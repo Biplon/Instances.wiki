@@ -1,3 +1,4 @@
+<pre>
 joinWindowHeadText: 'Select instance'
 playerText: 'player'
 ownInvText: 'Own inventory:'
@@ -24,3 +25,4 @@ waveClearedText: 'Wave cleared!'
 winText: 'Instance finished!'
 loseText: 'Instance failed!'
 canNotStartReadyCheckText: 'Cant start ready check'
+</pre>
