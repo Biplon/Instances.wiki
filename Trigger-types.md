@@ -1,6 +1,17 @@
 Can add to all instance types.
 subregionid in instance.yml or main if general instance region 
 posid define in the instance.yml
+### List:
+    OnCreatureDeath
+    OnPlayerDeath
+    OnRegionEnter
+    OnRegionLeave
+    OnChat
+    OnBlockClick
+    OnClickWithItem
+    OnLeverChange
+    OnPressurePlateActivate
+    OnButtonClick
 ### Implementation:
 <pre>
 trigger:
