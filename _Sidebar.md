@@ -6,7 +6,7 @@ Config<br/>
 [Commands and permissions](https://github.com/Biplon/Instances/wiki/Commands-and-permissions)<br/>
 
 # Create instance
-Quick start<br/>
+[Quick start](https://github.com/Biplon/Instances/wiki/Quick-start)<br/>
 [Instance types](https://github.com/Biplon/Instances/wiki/Instance-types)<br/>
 [Task types](https://github.com/Biplon/Instances/wiki/Task-types)<br/>
 [Repetitive types](https://github.com/Biplon/Instances/wiki/Repetitive-types) <br/>
